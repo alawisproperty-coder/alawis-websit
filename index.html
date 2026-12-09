@@ -12,7 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237C94FF'/%3E%3Cstop offset='1' stop-color='%233148E0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='120' height='120' rx='30' fill='url(%23g)'/%3E%3Cpath d='M35 88 L60 33 L85 88' fill='none' stroke='white' stroke-width='15' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='52' y='71' width='16' height='16' rx='4' fill='white'/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Alawis Services", "description": "Digital and AI agency building websites, web apps, mobile apps and AI receptionists for Australian businesses.", "telephone": "+61414712224", "email": "alawisproperty@gmail.com", "areaServed": "AU", "knowsAbout": ["Website design", "Web apps", "Mobile apps", "AI receptionists", "Appointment reminders"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Alawis Services", "description": "Digital and AI agency building websites, web apps, mobile apps and AI receptionists for Australian businesses.", "telephone": "+61414712224", "email": "alawisproperty@gmail.com", "areaServed": "AU", "sameAs": ["https://www.instagram.com/alawisagency/"], "knowsAbout": ["Website design", "Web apps", "Mobile apps", "AI receptionists", "Appointment reminders"]}</script>
 <title>Alawis Services | Websites, apps and AI receptionists</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1048,6 +1048,49 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
   .js .draw .ln{stroke-dashoffset:0 !important}
   .js .draw .fade{opacity:1}
 }
+
+/* ---------- stop renting band ---------- */
+.own-band{padding:clamp(90px,12vw,170px) 0 clamp(60px,8vw,110px);position:relative;overflow:hidden}
+.ob-kick{color:var(--sky);font-weight:600;font-size:clamp(17px,1.6vw,20px);margin:0 0 18px}
+.ob-l1,.ob-l2{font-family:var(--display);font-weight:800;letter-spacing:-.05em;line-height:.92;font-size:clamp(58px,11vw,170px)}
+.ob-l1{position:relative;display:inline-block;color:var(--dim);opacity:calc(1 - var(--p,0)*.55);transform:translateX(calc(var(--p,0)*-1.5vw))}
+.ob-strike{position:absolute;left:0;top:52%;height:.09em;width:calc(var(--p,0)*104%);background:#FF5A6E;border-radius:99px;box-shadow:0 0 30px rgba(255,90,110,.6)}
+.ob-l2{display:block;width:max-content;max-width:100%;background:linear-gradient(90deg,#fff 0,var(--sky) 40%,var(--blue-hi) 70%,rgba(255,255,255,.12) 70.01%);background-size:240% 100%;background-position:calc(100% - var(--p,0)*100%) 0;-webkit-background-clip:text;background-clip:text;color:transparent;transform:translateX(calc((1 - var(--p,0))*4vw))}
+.ob-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:clamp(28px,4vw,48px)}
+.ob-chips span{padding:12px 20px;border-radius:99px;border:1px solid var(--line);background:rgba(15,17,32,.6);font-weight:600;opacity:0;transform:translateY(18px) scale(.92);transition:opacity .6s var(--out),transform .6s var(--out)}
+.ob-chips span:nth-child(2){transition-delay:.08s}.ob-chips span:nth-child(3){transition-delay:.16s}.ob-chips span:nth-child(4){transition-delay:.24s;background:var(--blue);border-color:var(--blue);color:#fff}
+.own-band.lit .ob-chips span{opacity:1;transform:none}
+/* ---------- video showcase ---------- */
+.watch{padding-bottom:clamp(60px,8vw,110px)}
+.watch .sec-head p{color:var(--dim);max-width:560px}
+.watch-grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(18px,3vw,36px);align-items:end}
+.wv-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.wv-tabs button{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:10px 18px;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .3s,border-color .3s,transform .3s var(--out)}
+.wv-tabs button:hover{transform:translateY(-2px);border-color:rgba(110,136,255,.55)}
+.wv-tabs button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.wv-frame{position:relative;border-radius:20px;overflow:hidden;background:#0B0F1A;border:1px solid var(--line);box-shadow:0 50px 120px -40px rgba(49,80,255,.55),0 30px 60px -30px #000;transform:perspective(1800px) rotateX(calc(var(--tilt,1)*7deg)) scale(calc(.94 + (1 - var(--tilt,1))*.06));transition:transform .2s linear}
+.wv-bar{height:34px;background:#161C2E;display:flex;align-items:center;gap:7px;padding:0 14px}.wv-bar i{width:11px;height:11px;border-radius:50%;background:#F26B5B}.wv-bar i+i{background:#F5B942}.wv-bar i+i+i{background:#3DBE7A}
+.wv-vid{display:block;width:100%;height:auto;background:#0B0F1A;transition:opacity .45s var(--out)}
+.wv-vid.swap{opacity:0}
+.wv-prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:rgba(255,255,255,.08)}.wv-prog i{display:block;height:100%;width:0;background:var(--blue-hi)}
+.wv-side{display:flex;flex-direction:column;gap:16px}
+.wv-phone{position:relative;border-radius:44px;padding:9px;background:linear-gradient(135deg,#6A6E78,#24262C 25%,#101014 60%,#4A4D56);box-shadow:0 40px 90px -30px rgba(0,0,0,.9);animation:wvfloat 6s ease-in-out infinite}
+.wv-phone .wv-vid{border-radius:36px;aspect-ratio:9/16;object-fit:cover}
+.wv-isl{position:absolute;left:50%;top:20px;width:84px;height:24px;margin-left:-42px;border-radius:20px;background:#000;z-index:2}
+@keyframes wvfloat{50%{transform:translateY(-12px) rotate(-1deg)}}
+.wv-ig{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:20px;background:var(--surface);border:1px solid var(--line);transition:border-color .3s,transform .4s var(--out)}
+.wv-ig:hover{transform:translateY(-3px);border-color:rgba(225,48,108,.6)}
+.wv-ig svg,.way-ig .ic svg{flex:none}
+.wv-ig>svg{width:44px;height:44px;padding:10px;border-radius:14px;color:#fff;background:linear-gradient(45deg,#F9A825,#E1306C 50%,#833AB4)}
+.wv-ig small{display:block;color:var(--dim);font-size:13px}.wv-ig b{font-size:17px}
+.way-ig .ic{background:linear-gradient(45deg,#F9A825,#E1306C 50%,#833AB4);box-shadow:0 10px 24px -10px rgba(225,48,108,.9)}
+.ig-fab{position:fixed;right:18px;bottom:18px;z-index:45;display:flex;align-items:center;gap:10px;padding:10px 16px 10px 10px;border-radius:99px;color:#fff;font-weight:700;font-size:15px;background:linear-gradient(45deg,#F9A825,#E1306C 50%,#833AB4);box-shadow:0 14px 34px -10px rgba(225,48,108,.8);transform:translateY(120px);opacity:0;transition:transform .6s var(--out),opacity .6s var(--out)}
+.ig-fab.show{transform:none;opacity:1}
+.ig-fab svg{width:26px;height:26px}
+.ig-fab::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 0 rgba(225,48,108,.6);animation:igpulse 2.6s infinite}
+@keyframes igpulse{70%{box-shadow:0 0 0 16px rgba(225,48,108,0)}100%{box-shadow:0 0 0 0 rgba(225,48,108,0)}}
+@media (max-width:860px){.watch-grid{grid-template-columns:1fr}.wv-side{flex-direction:row;align-items:center}.wv-phone{width:46%;max-width:220px}.wv-ig{flex:1;flex-direction:column;align-items:flex-start}.ig-fab span{display:none}.ig-fab{padding:10px}}
+@media (prefers-reduced-motion:reduce){.wv-phone,.ig-fab::after{animation:none}.ob-chips span{opacity:1;transform:none}}
 </style>
 </head>
 <body>
@@ -1118,6 +1161,7 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
   </defs>
 </svg>
 
+<a class="ig-fab" href="https://www.instagram.com/alawisagency/" target="_blank" rel="noopener" aria-label="Follow Alawis on Instagram, @alawisagency"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>@alawisagency</span></a>
 <div class="sky" aria-hidden="true"><div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div></div>
 <div class="wipe" id="wipe" aria-hidden="true"><b id="wipeText"></b></div>
 
@@ -1150,6 +1194,7 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
   <div class="sheet-foot">
     <span>Call or text <a href="tel:0414712224">0414 712 224</a></span>
     <span>Email <a href="mailto:alawisproperty@gmail.com">alawisproperty@gmail.com</a></span>
+    <span>Instagram <a href="https://www.instagram.com/alawisagency/" target="_blank" rel="noopener">@alawisagency</a></span>
   </div>
 </nav>
 
@@ -1251,29 +1296,64 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
 
   <div class="marquee" aria-hidden="true">
     <div class="mq">
-      <span>Websites<i></i></span><span class="o">Mobile apps</span><span><i></i>Web apps<i></i></span><span class="o">Redesigns</span><span><i></i>AI receptionists<i></i></span><span class="o">Landing pages</span>
-      <span>Websites<i></i></span><span class="o">Mobile apps</span><span><i></i>Web apps<i></i></span><span class="o">Redesigns</span><span><i></i>AI receptionists<i></i></span><span class="o">Landing pages</span>
+      <span>Stop renting<i></i></span><span class="o">Start owning</span><span><i></i>Websites<i></i></span><span class="o">Apps</span><span><i></i>AI receptionists<i></i></span><span class="o">Built once</span>
+      <span>Stop renting<i></i></span><span class="o">Start owning</span><span><i></i>Websites<i></i></span><span class="o">Apps</span><span><i></i>AI receptionists<i></i></span><span class="o">Built once</span>
+    </div>
+  </div>
+
+  <div class="own-band" id="ownBand" aria-label="Stop renting. Start owning.">
+    <div class="wrap">
+      <p class="ob-kick" data-r>Why rent your software forever?</p>
+      <div class="ob-l1" aria-hidden="true"><span>Stop renting.</span><i class="ob-strike"></i></div>
+      <div class="ob-l2" aria-hidden="true">Start owning.</div>
+      <div class="ob-chips" aria-hidden="true"><span>Built once</span><span>No monthly fees</span><span>No per-staff fees</span><span>Yours forever</span></div>
+    </div>
+  </div>
+
+  <div class="wrap watch" id="watch">
+    <div class="sec-head">
+      <h2 data-r>See it in action.</h2>
+      <p data-r style="--d:.1s">Apps we build for real businesses. Rosters, jobs, bookings, invoices and AI, all in one place.</p>
+    </div>
+    <div class="watch-grid">
+      <div class="wv-main" data-r>
+        <div class="wv-tabs" role="tablist" aria-label="Demo videos">
+          <button type="button" class="on" data-src="videos/demo-ndis.mp4" role="tab" aria-selected="true">NDIS providers</button>
+          <button type="button" data-src="videos/demo-construction.mp4" role="tab" aria-selected="false">Construction &amp; transport</button>
+          <button type="button" data-src="videos/demo-health.mp4" role="tab" aria-selected="false">Dental, medical &amp; physio</button>
+        </div>
+        <div class="wv-frame"><div class="wv-bar"><i></i><i></i><i></i></div>
+          <video id="demoVid" class="wv-vid" src="videos/demo-ndis.mp4" muted autoplay loop playsinline preload="metadata" disablepictureinpicture></video>
+          <div class="wv-prog"><i id="demoProg"></i></div>
+        </div>
+      </div>
+      <div class="wv-side" data-r style="--d:.15s">
+        <div class="wv-phone"><span class="wv-isl"></span>
+          <video class="wv-vid" src="videos/showcase.mp4" muted autoplay loop playsinline preload="metadata" disablepictureinpicture></video>
+        </div>
+        <a class="wv-ig" href="https://www.instagram.com/alawisagency/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span><small>More videos on Instagram</small><b>@alawisagency</b></span></a>
+      </div>
     </div>
   </div>
 
   <div class="wrap own2" id="own">
     <div class="own2-head">
-      <h2 data-r>Own it instead of renting it.</h2>
-      <p data-r style="--d:.1s">Most business software charges you every month, for every staff member, forever. We build your app once and it's yours.</p>
+      <h2 data-r>Why waste money every month?</h2>
+      <p data-r style="--d:.1s">Most business software charges you every month, for every staff member, forever. Have your app built once, and it's yours to keep.</p>
     </div>
     <div class="own2-grid">
       <div class="oc them" data-r>
         <div class="och"><b>Subscription software</b><span>Pay every month</span></div>
         <ul><li style="--i:0"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Price</small>Monthly fee for every staff member</span></li><li style="--i:1"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Adding staff</small>Your bill goes up with every new worker</span></li><li style="--i:2"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Branding</small>Their name and logo</span></li><li style="--i:3"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Features</small>Fixed plans, extras cost more</span></li><li style="--i:4"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Your data</small>Kept in their system</span></li><li style="--i:5"><span class="mk no" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M7 7l10 10M17 7L7 17"/></svg></span><span><small>Changes</small>Wait for their roadmap</span></li></ul>
-        <div class="ocf"><span>10 staff</span><b>$1,000–$3,000</b><small>a year, and it goes up with every new hire</small></div>
+        <div class="ocf"><span>Every month</span><b>Forever</b><small>and it goes up with every new hire</small></div>
       </div>
       <div class="oc us" data-r style="--d:.12s">
         <div class="och"><b>Your own app</b><span class="tagp">Pay once</span></div>
         <ul><li style="--i:0"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Price</small>One-off build price</span></li><li style="--i:1"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Adding staff</small>No extra fees as you grow</span></li><li style="--i:2"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Branding</small>Your name, logo and domain</span></li><li style="--i:3"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Features</small>Built around how you work</span></li><li style="--i:4"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Your data</small>Your own database, in Australia</span></li><li style="--i:5"><span class="mk yes" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span><span><small>Changes</small>Ask us and we add it</span></li></ul>
-        <div class="ocf"><span>Any team size</span><b>One price</b><small>plus hosting and texts at cost</small></div>
+        <div class="ocf"><span>Any team size</span><b>Built once</b><small>Yours to keep, with no per-staff fees</small></div>
       </div>
     </div>
-    <div class="own2-cta" data-r><a class="btn btn-blue" href="#contact">Get a price for your app</a><a class="btn btn-line" href="#ndis">See what's included</a></div>
+    <div class="own2-cta" data-r><a class="btn btn-blue" href="#contact">Book a free 15-minute demo</a><a class="btn btn-line" href="#ndis">See what's included</a></div>
   </div>
 
   <div class="sec statement">
@@ -2047,6 +2127,10 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
           <span class="ic"><svg aria-hidden="true"><use href="#chat"/></svg></span>
           <span><small>Text</small><b>0414 712 224</b></span>
         </a>
+        <a class="way way-ig" href="https://www.instagram.com/alawisagency/" target="_blank" rel="noopener" data-r style="--d:.12s">
+          <span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+          <span><small>Instagram</small><b>@alawisagency</b></span>
+        </a>
         <div class="way" data-r style="--d:.16s">
           <a class="ic" href="mailto:alawisproperty@gmail.com" aria-label="Email alawisproperty@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg></a>
           <a href="mailto:alawisproperty@gmail.com" style="min-width:0"><small>Email</small><b style="font-size:clamp(17px,1.8vw,22px)">alawisproperty@gmail.com</b></a>
@@ -2067,16 +2151,6 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
             <label><input type="checkbox" name="need" value="an NDIS provider app" id="n7"><span>NDIS app</span></label>
             <label><input type="checkbox" name="need" value="online payments" id="n8"><span>Online payments</span></label>
             <label><input type="checkbox" name="need" value="something else" id="n4"><span>Not sure yet</span></label>
-          </div>
-        </fieldset>
-        <fieldset>
-          <legend>Budget (optional)</legend>
-          <div class="chips">
-            <label><input type="radio" name="budget" value="under $1,000" id="b1"><span>Under $1k</span></label>
-            <label><input type="radio" name="budget" value="$1,000 to $3,000" id="b2"><span>$1k–$3k</span></label>
-            <label><input type="radio" name="budget" value="$3,000 to $5,000" id="b3"><span>$3k–$5k</span></label>
-            <label><input type="radio" name="budget" value="over $5,000" id="b4"><span>$5k+</span></label>
-            <label><input type="radio" name="budget" value="not sure yet" id="b5"><span>Not sure</span></label>
           </div>
         </fieldset>
         <div class="row2">
@@ -2111,10 +2185,11 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
         <h4>Get in touch</h4>
         <a href="tel:0414712224">0414 712 224</a>
         <a href="mailto:alawisproperty@gmail.com">alawisproperty@gmail.com</a>
+        <a href="https://www.instagram.com/alawisagency/" target="_blank" rel="noopener">Instagram @alawisagency</a>
       </div>
     </div>
     <div class="giant" aria-hidden="true">alawis.</div>
-    <div class="legal"><span>© 2025 Alawis Services</span><span>Web, app &amp; AI agency</span></div>
+    <div class="legal"><span>© 2026 Alawis Services</span><span>Web, app &amp; AI agency</span></div>
   </div>
 </footer>
 
@@ -2270,8 +2345,6 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
     var t = 'Hi Alawis,';
     if (name) t += ' this is ' + name + (biz ? ' from ' + biz : '') + '.'; else if (biz) t += ' this is ' + biz + '.';
     if (needs.length) t += ' I\'m interested in ' + needs.join(' and ') + '.';
-    var bud = form.querySelector('input[name=budget]:checked');
-    if (bud) t += ' My budget is ' + bud.value + '.';
     if (msg) t += ' ' + msg;
     smsBtn.href = 'sms:0414712224?&body=' + encodeURIComponent(t);
     var subj = 'Quote request' + (biz ? ' from ' + biz : (name ? ' from ' + name : ''));
@@ -2789,6 +2862,39 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
   })();
 
   show(location.hash.slice(1));
+})();
+
+/* ---------- stop renting band, videos, instagram button ---------- */
+(function(){
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var band = document.getElementById('ownBand'), frame = document.querySelector('.wv-frame');
+  function onScroll(){
+    var vh = innerHeight;
+    if (band && band.offsetParent){ var r = band.getBoundingClientRect(); var p = reduce ? 1 : Math.max(0, Math.min(1, (vh*.85 - r.top) / (vh*.6))); band.style.setProperty('--p', p.toFixed(3)); band.classList.toggle('lit', p > .85); }
+    if (frame && frame.offsetParent){ var f = frame.getBoundingClientRect(); var q = reduce ? 0 : Math.max(0, Math.min(1, (f.top - vh*.15) / (vh*.6))); frame.style.setProperty('--tilt', q.toFixed(3)); }
+    var fab = document.querySelector('.ig-fab'); if (fab) fab.classList.toggle('show', scrollY > 500);
+  }
+  addEventListener('scroll', onScroll, {passive:true}); addEventListener('resize', onScroll); addEventListener('hashchange', function(){ setTimeout(onScroll, 450); }); onScroll(); setTimeout(onScroll, 800);
+
+  // videos: always silent, play only when on screen
+  var vids = [].slice.call(document.querySelectorAll('.wv-vid'));
+  vids.forEach(function(v){ v.muted = true; v.defaultMuted = true; v.volume = 0; v.setAttribute('muted',''); v.addEventListener('volumechange', function(){ if (!v.muted) v.muted = true; }); });
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting && !reduce){ var pr = e.target.play(); if (pr && pr.catch) pr.catch(function(){}); } else e.target.pause(); }); }, {threshold:.25});
+    vids.forEach(function(v){ io.observe(v); });
+  }
+  if (reduce) vids.forEach(function(v){ v.removeAttribute('autoplay'); v.pause(); v.setAttribute('controls',''); });
+
+  var dv = document.getElementById('demoVid'), bar = document.getElementById('demoProg');
+  if (dv && bar) dv.addEventListener('timeupdate', function(){ if (dv.duration) bar.style.width = (dv.currentTime / dv.duration * 100) + '%'; });
+  [].forEach.call(document.querySelectorAll('.wv-tabs button'), function(b, i, all){
+    b.addEventListener('click', function(){
+      if (b.classList.contains('on')) return;
+      [].forEach.call(all, function(x){ x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b); });
+      dv.classList.add('swap');
+      setTimeout(function(){ dv.src = b.dataset.src; dv.muted = true; var pr = dv.play(); if (pr && pr.catch) pr.catch(function(){}); dv.classList.remove('swap'); }, 350);
+    });
+  });
 })();
 </script>
 </body>
