@@ -1234,6 +1234,14 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
  .s3.click .s3-step{display:block;padding:10px 0 10px 14px}
  .s3.click .s3-step span{max-height:0}.s3.click .s3-step.on span{max-height:80px}
 }
+.agent .ag-acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.agent a.ag-btn{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;height:42px;padding:0 18px;border-radius:99px;font-family:inherit;font-weight:800;font-size:15px;line-height:1;color:#fff;cursor:pointer;white-space:nowrap}
+.agent a.ag-b-mail{background:var(--x-accent,#4D6BFF)}
+.agent a.ag-b-call{background:#16A34A}
+.agent a.ag-btn:hover{filter:brightness(1.1)}
+.agent a.ag-btn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ag-fab{transition:opacity .3s}
+@media (max-width:600px){.agent .ag-chip{padding:7px 12px;font-size:13px}.agent .ag-chips{gap:6px}.agent .ag-log{height:300px}.agent .ag-msg{font-size:15px}}
 .s3-hint{margin:14px 0 0;color:var(--x-dim)} .s3-bar{font-style:normal}.reels{padding-bottom:clamp(60px,8vw,110px)}.reels .sec-head p{color:var(--dim)}.reel-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}.reel{margin:0}.reel video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#0B0F1A;border:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(49,80,255,.5)}.reel figcaption{margin-top:10px;font-weight:700;font-size:15px;color:var(--dim)}@media (max-width:1000px){.reel-row{grid-template-columns:repeat(6,62%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.reel{scroll-snap-align:start}}.care{padding-bottom:clamp(50px,7vw,100px)}.care-in{display:grid;grid-template-columns:1.2fr 1fr auto;gap:clamp(20px,3vw,40px);align-items:center;padding:clamp(26px,4vw,46px);border-radius:32px;background:linear-gradient(135deg,rgba(77,107,255,.16),rgba(139,92,246,.08));border:1px solid var(--line)}.care h2{margin:0;font-size:clamp(28px,3.4vw,46px);letter-spacing:-.03em;line-height:1.05}.care p{color:var(--dim);margin:12px 0 0;max-width:34em}.care ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.care li b{display:block}.care li span{color:var(--dim)}@media (max-width:900px){.care-in{grid-template-columns:1fr}}.indus{margin-top:clamp(50px,7vw,90px)}.indus h2{margin:0;font-size:clamp(30px,3.8vw,52px);letter-spacing:-.03em}.indus>p{color:var(--dim);margin:10px 0 0}.ind-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px}.ind-grid .ind{display:block;padding:18px 20px;border-radius:20px;background:var(--surface);border:1px solid var(--line);transition:transform .4s cubic-bezier(.2,.8,.2,1),border-color .3s}.ind:hover{transform:translateY(-3px);border-color:rgba(110,136,255,.55)}.ind b{display:block;font-size:17px}.ind span{display:block;color:var(--dim);font-size:14px;margin-top:4px}.ind-grid .ind-you{background:var(--blue);border-color:var(--blue)}.ind-grid .ind-you span{color:#DCE3FF}.ind-ex{margin:clamp(50px,6vw,80px) 0 0;font-size:clamp(22px,2.4vw,30px);color:var(--dim)}@media (max-width:900px){.ind-grid{grid-template-columns:1fr 1fr}}</style>
 </head>
 <body>
@@ -2028,7 +2036,7 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
       <p data-r style="--d:.1s">From setup to payday. Scroll through.</p>
     </div>
     <div class="story" id="story">
-      <div class="st-stick" aria-hidden="true"><div class="st-ph"><div class="st-scr"><span class="isl"></span><div class="ss on" data-s="0"><div class="ss-h">Setup</div><div class="ss-list"><div class="ok">Business details</div><div class="ok">NDIS price guide</div><div class="ok">Pay rates</div><div class="ok">Xero connected</div><div class="wait">Invite your team</div></div><div class="ss-bar"><i style="--p:.8"></i></div><small class="ss-m">4 of 5 done</small></div><div class="ss" data-s="1"><div class="ss-h">Team</div><div class="ss-people"><div><u>AN</u><span>Aisha N.<small>Screening ✓ · First aid ✓</small></span></div><div><u style="background:#16A37A">TR</u><span>Tom R.<small>First aid expires in 21 days</small></span><em>Soon</em></div><div><u style="background:#B7791F">PS</u><span>Priya S.<small>Invite sent · waiting</small></span></div></div><div class="ss-btn">+ Invite worker</div></div><div class="ss" data-s="2"><div class="ss-h">Participant</div><div class="ss-card"><b>Ben K.</b><small>Plan-managed · ends 30 Jun</small><div class="ss-bud"><span>Core supports</span><span>$18,240 left</span></div><div class="ss-bar"><i style="--p:.62"></i></div><div class="ss-tags"><span>Community access</span><span>Daily living</span></div></div><div class="ss-goal">Goal: catch the bus on my own</div></div><div class="ss" data-s="3"><div class="ss-h">This week</div><div class="ss-week"><div><small>Mon</small><i class="a">Ben 9–1</i><i class="b">Grace 3–7</i></div><div><small>Tue</small><i class="c">Sam 8–11</i></div><div><small>Wed</small><i class="a">Ben 9–1</i><i class="open">Open shift</i></div><div><small>Thu</small><i class="b">Grace 10–2</i></div></div><div class="ss-alert">Open shift sent to 4 workers</div></div><div class="ss" data-s="4"><div class="ss-h">Shift</div><div class="ss-card"><b>Community access</b><small>Ben K. · 9:00 am to 1:00 pm</small></div><div class="ss-big"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d=&quot;M5 12l5 5 9-10&quot;/></svg> Clocked in · 8:58</div><div class="ss-note"><small>Progress note</small>Walked to the park and bought lunch independently.</div></div><div class="ss" data-s="5"><div class="ss-h">Invoice run</div><div class="ss-inv"><div><span>Grace H. · 9 shifts</span><em>Sent</em></div><div><span>Ben K. · 6 shifts</span><em>Sent</em></div><div><span>Bulk claim · 36 people</span><em>Ready</em></div></div><div class="ss-xero"><span class="xlogo" style="margin:0">X</span>Synced to Xero</div><div class="ss-total"><small>This fortnight</small><b>$24,860</b></div></div></div></div><div class="st-dots"><i class=on></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      <div class="st-stick" aria-hidden="true"><div class="st-ph"><div class="st-scr"><span class="isl"></span><div class="ss on" data-s="0"><div class="ss-h">Setup</div><div class="ss-list"><div class="ok">Business details</div><div class="ok">NDIS price guide</div><div class="ok">Pay rates</div><div class="ok">Xero connected</div><div class="wait">Invite your team</div></div><div class="ss-bar"><i style="--p:.8"></i></div><small class="ss-m">4 of 5 done</small></div><div class="ss" data-s="1"><div class="ss-h">Team</div><div class="ss-people"><div><u>AN</u><span>Aisha N.<small>Screening ✓ · First aid ✓</small></span></div><div><u style="background:#16A37A">TR</u><span>Tom R.<small>First aid expires in 21 days</small></span><em>Soon</em></div><div><u style="background:#B7791F">PS</u><span>Priya S.<small>Invite sent · waiting</small></span></div></div><div class="ss-btn">+ Invite worker</div></div><div class="ss" data-s="2"><div class="ss-h">Participant</div><div class="ss-card"><b>Ben K.</b><small>Plan-managed · ends 30 Jun</small><div class="ss-bud"><span>Core supports</span><span>$18,240 left</span></div><div class="ss-bar"><i style="--p:.62"></i></div><div class="ss-tags"><span>Community access</span><span>Daily living</span></div></div><div class="ss-goal">Goal: catch the bus on my own</div></div><div class="ss" data-s="3"><div class="ss-h">This week</div><div class="ss-week"><div><small>Mon</small><i class="a">Ben 9–1</i><i class="b">Grace 3–7</i></div><div><small>Tue</small><i class="c">Sam 8–11</i></div><div><small>Wed</small><i class="a">Ben 9–1</i><i class="open">Open shift</i></div><div><small>Thu</small><i class="b">Grace 10–2</i></div></div><div class="ss-alert">Open shift sent to 4 workers</div></div><div class="ss" data-s="4"><div class="ss-h">Shift</div><div class="ss-card"><b>Community access</b><small>Ben K. · 9:00 am to 1:00 pm</small></div><div class="ss-big"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg> Clocked in · 8:58</div><div class="ss-note"><small>Progress note</small>Walked to the park and bought lunch independently.</div></div><div class="ss" data-s="5"><div class="ss-h">Invoice run</div><div class="ss-inv"><div><span>Grace H. · 9 shifts</span><em>Sent</em></div><div><span>Ben K. · 6 shifts</span><em>Sent</em></div><div><span>Bulk claim · 36 people</span><em>Ready</em></div></div><div class="ss-xero"><span class="xlogo" style="margin:0">X</span>Synced to Xero</div><div class="ss-total"><small>This fortnight</small><b>$24,860</b></div></div></div></div><div class="st-dots"><i class=on></i><i></i><i></i><i></i><i></i><i></i></div></div>
       <div class="st-steps">
         <div class="st on" data-s="0"><span class="sn">01</span><h3>Set up with us</h3><p>We load your business details, logo, NDIS price guide and pay rates. You don't have to set anything up yourself.</p><ul><li><svg aria-hidden="true"><use href="#tick"/></svg>Your branding and ABN on every invoice</li><li><svg aria-hidden="true"><use href="#tick"/></svg>Current NDIS price limits loaded</li><li><svg aria-hidden="true"><use href="#tick"/></svg>Pay levels, weekend and holiday rates</li></ul></div>
         <div class="st" data-s="1"><span class="sn">02</span><h3>Invite your team</h3><p>Each worker gets a text invite. They sign up on their phone and upload their checks and certificates.</p><ul><li><svg aria-hidden="true"><use href="#tick"/></svg>Screening checks and first aid stored</li><li><svg aria-hidden="true"><use href="#tick"/></svg>Alerts before anything expires</li><li><svg aria-hidden="true"><use href="#tick"/></svg>Bank, tax and super details for pay</li></ul></div>
@@ -2312,7 +2320,7 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
       <p data-r style="--d:.3s">Tell us what you need. We'll get back to you quickly.</p>
     </div>
       <div class="agent" data-r>
-        <div class="ag-head"><div class="ag-ava">W</div><div><b>Chat with Wis</b><small><i></i>Alawis AI assistant · replies instantly</small></div><div class="ag-ch"><span>Website</span><span>Instagram</span><span>WhatsApp</span></div></div>
+        <div class="ag-head"><div class="ag-ava">W</div><div><b>Chat with Wis</b><small><i></i>Alawis AI assistant · replies instantly</small></div><div class="ag-ch"><span>Website chat</span><span>Email</span><span>Phone</span></div></div>
         <div class="ag-log" id="agentLog" aria-live="polite"></div>
         <div class="ag-chips" id="agentChips"></div>
         <form class="ag-form" id="agentForm" autocomplete="off"><input id="agentIn" type="text" placeholder="Ask anything, or type 'book a demo'" aria-label="Message Wis"><button type="submit">Send</button></form>
@@ -3235,7 +3243,7 @@ footer{margin-top:clamp(80px,10vw,140px);border-top:1px solid var(--line);overfl
   }
 })();
 
-window.AGENT={name:'Wis',biz:'Alawis',phone:'0414712224',wa:'61414712224',ig:'alawisagency',email:'alawisproperty@gmail.com',
+window.AGENT={phoneLabel:'0414 712 224',name:'Wis',biz:'Alawis',phone:'0414712224',wa:'61414712224',ig:'alawisagency',email:'alawisproperty@gmail.com',
 goto:function(){ if(location.hash!=='#contact') location.hash='#contact'; setTimeout(function(){var a=document.querySelector('.agent'); if(a) a.scrollIntoView({behavior:'smooth',block:'center'});},650); },
 greet:"Hi, I'm Wis, the AI assistant for Alawis. I can answer your questions or book you a free 15-minute demo. What can I help with?",
 chips:['What do you build?','How much does it cost?','How does it work?','AI messaging agents','Book a free demo'],
@@ -3256,7 +3264,7 @@ kb:[
 {k:/website|web site|site|landing/i,a:"We build fast, mobile-friendly websites that bring in work, with quote forms, online bookings and payments built in. Want to book a free call to talk about yours?"},
 {k:/app\b|apps|mobile|ios|android|web app/i,a:"We build web apps that work on any phone, and mobile apps too. You tell us the features, we build them, and the app is yours. Want to book a free 15-minute demo?"},
 {k:/where|location|based|australia/i,a:"We work with businesses right across Australia. Everything can be done over the phone and online."},
-{k:/contact|phone number|email|talk to (a )?(human|person)|real person/i,a:"You can reach our team on 0414 712 224, on WhatsApp or Instagram @alawisagency, or email alawisproperty@gmail.com.",links:true},
+{k:/contact|phone number|email|talk to (a )?(human|person)|real person/i,a:"You can call our team on 0414 712 224 or email alawisproperty@gmail.com, and we will book you in.",links:true},
 {k:/thank|thanks|cheers|bye/i,a:"You're welcome! If you'd like to chat with the team, just type 'book a demo'."}
 ],
 fallback:"Good question. I'll make sure the team answers that properly. You can send it to us here, or type 'book a demo' and I'll set up a free 15-minute call.",
@@ -3279,25 +3287,23 @@ leadMsg:function(l){return "Hi Alawis, I'm "+l.name+" from "+l.biz+". I'd like a
   }
   function link(href, label, cls){ return '<a class="ag-btn '+(cls||'')+'" href="'+href+'" target="_blank" rel="noopener">'+label+'</a>'; }
   function channels(msg){
-    var t=encodeURIComponent(msg||('Hi '+A.biz+', I\'d like to book a free 15-minute demo.'));
+    var body=encodeURIComponent(msg||('Hi '+A.biz+', I would like to book a time to chat.'));
     var h='<div class="ag-acts">';
-    if (A.wa) h+=link('https://wa.me/'+A.wa+'?text='+t,'WhatsApp','wa');
-    if (A.phone) h+=link('sms:'+A.phone+'?&body='+t,'Text us','sms');
-    if (A.ig) h+=link('https://ig.me/m/'+A.ig,'Instagram DM','ig');
-    if (A.email) h+=link('mailto:'+A.email+'?subject='+encodeURIComponent('Enquiry from website')+'&body='+t,'Email','em');
+    if (A.email) h+='<a class="ag-btn ag-b-mail" href="mailto:'+A.email+'?subject='+encodeURIComponent('Booking request from your website')+'&body='+body+'">Email us</a>';
+    if (A.phone) h+='<a class="ag-btn ag-b-call" href="tel:'+A.phone+'">Call '+(A.phoneLabel||A.phone)+'</a>';
     return h+'</div>';
   }
   A.channels = channels;
   function startLead(){ lead={}; step=1; bot(A.leadQ1||"Great, let's book it in. What's your first name?", []); }
   function leadStep(txt){
-    if (step===1){ lead.name=txt; step=2; bot('Thanks '+esc(txt.split(' ')[0])+'! '+(A.leadQ2||"What's the name of your business?"), A.leadQ2Chips||[]); return; }
+    if (step===1){ txt=txt.replace(/\b\w/g,function(c){return c.toUpperCase();}); lead.name=txt; step=2; bot('Thanks '+esc(txt.split(' ')[0])+'! '+(A.leadQ2||"What's the name of your business?"), A.leadQ2Chips||[]); return; }
     if (step===2){ lead.biz=txt; step=3; bot(A.leadQ3||'What would you like help with?', A.leadNeedChips||[]); return; }
     if (step===3){ lead.need=txt; step=4; bot(A.leadQ4||"And what's the best phone number to reach you on?", []); return; }
     if (step===4){
       if (!/\d{6,}/.test(txt.replace(/\D/g,''))) { bot("That doesn't look like a phone number. Could you type it again?", []); return; }
       lead.phone=txt; step=0;
       var msg=(A.leadMsg? A.leadMsg(lead) : 'Hi '+A.biz+', I\'m '+lead.name+' from '+lead.biz+'. I\'m interested in '+lead.need+'. Best number: '+lead.phone+'.');
-      bot('Perfect. Tap one of these to send it to us and we\'ll get back to you quickly.<div class="ag-sum"><b>'+esc(lead.name)+'</b> · '+esc(lead.biz)+'<br>'+esc(lead.need)+'<br>'+esc(lead.phone)+'</div>', ['Ask something else'], channels(msg));
+      bot('Thanks '+esc(lead.name.split(' ')[0])+'! Tap <b>Email us</b> to send us your details, or give us a call. We\'ll book you in and get everything ready.<div class="ag-sum"><b>'+esc(lead.name)+'</b> · '+esc(lead.biz)+'<br>'+esc(lead.need)+'<br>'+esc(lead.phone)+'</div>', ['Ask something else'], channels(msg));
       return;
     }
   }
@@ -3315,6 +3321,8 @@ leadMsg:function(l){return "Hi Alawis, I'm "+l.name+" from "+l.biz+". I'd like a
   if (fab) fab.addEventListener('click', function(){ if (A.goto) A.goto(); setTimeout(function(){ start(); input.focus({preventScroll:true}); }, 700); });
   window.addEventListener('hashchange', function(){ setTimeout(function(){ if (box.offsetParent) start(); }, 800); });
 })();
+(function(){ var fab=document.getElementById('agentFab'), ag=document.querySelector('.agent'); if(!fab||!ag||!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function(es){ es.forEach(function(e){ fab.style.opacity = e.isIntersecting ? '0' : ''; fab.style.pointerEvents = e.isIntersecting ? 'none' : ''; }); }, {threshold:.15}).observe(ag); })();
 </script>
 </body>
 </html>
